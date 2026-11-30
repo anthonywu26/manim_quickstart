@@ -1,0 +1,9 @@
+[project]
+name = "manim-quickstart"
+version = "0.1.0"
+description = "A project for getting started with manim."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "manim>=0.22.1",
+]
